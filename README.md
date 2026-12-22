@@ -1,7 +1,18 @@
-# EPOCH-86 / EPOCH Deploy
+# EPOCH Deploy
 
-This repository is the development workspace for the EPOCH Deploy Phase 1 scaffold.
+EPOCH Deploy is the deployment control plane for independent target projects.
 
-**Current mode: source-only development.** No Railway project, service, database, volume, build, or deployment is created by this repository initialization.
+## Current hosting
+- Console: Vercel
+- Source: DigitalGenesis/Epoch-86DEPLOYP1
+- Production branch: main
+- API: /api/health and /api/preflight
 
-Implementation work is kept on a dedicated development branch so the default branch remains a stable starting point.
+## Phase 1 boundaries
+- Project intake and deployment preflight are available in the web console.
+- Provider execution is approval-gated.
+- Railway resources, PostgreSQL, persistent storage, and the worker remain unprovisioned/disabled.
+- The first target profile is EPOCH-86; connect its current GitHub source in the console before creating a deployment plan.
+
+## Local development
+The console is static HTML with Vercel serverless API handlers. No frontend package installation is required.
